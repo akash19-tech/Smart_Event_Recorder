@@ -1,0 +1,32 @@
+[
+    {
+        "Event_type": "mock_event",
+        "timestamp": "20250926_074806",
+        "frame_index": 23,
+        "clip_path": "clips/event_20250926_074806.mp4"
+    },
+    {
+        "Event_type": "mock_event",
+        "timestamp": "20250927_081100",
+        "frame_index": 1,
+        "clip_path": "clips/event_20250927_081100.mp4"
+    },
+    {
+        "Event_type": "mock_event",
+        "timestamp": "20250928_202235",
+        "frame_index": 50,
+        "clip_path": "clips/event_20250928_202235.mp4"
+    },
+    {
+        "Event_type": "mock_event",
+        "timestamp": "20250928_202326",
+        "frame_index": 11,
+        "clip_path": "clips/event_20250928_202326.mp4"
+    },
+    {
+        "Event_type": "mock_event",
+        "timestamp": "20250928_203934",
+        "frame_index": 4,
+        "clip_path": "clips/event_20250928_203934.mp4"
+    }
+]
